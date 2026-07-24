@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(0, 0, 0);
+    color: wheat;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="%23ccaf8d" opacity="0.8"/></svg>') 12 12, auto;
+}
+nav{
+    position: fixed;
+    font-size: 3rem;
+    background-color: aliceblue;
+    width: 100vw;
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid black;
+}
+.top{
+    position: static;
+    width: 100vw;
+    padding-top: 4rem;
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 2rem;
+    font-size: large;
+}
+.top input{
+    width: 80%;
+    padding: 16px;
+    margin-top: 15px;
+    background-color: #e0e9f3; 
+    color: #ffffff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer; 
+    transition: all 0.2s ease-in-out;
+}
+.container{
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+}
+.resort{
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 2rem;
+    gap: 1rem;
+}
+.logout{
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.5rem;
+    gap: 2rem;
+}
+.room{
+    text-wrap: none;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+.room img{
+    width: 50%;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.5rem;
+}
+.content input{
+    width: 70%;
+    padding: 16px;
+    margin-top: 25px;
+    background-color: #b2c3d3; 
+    color: #ffffff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer; 
+    transition: all 0.2s ease-in-out;
+}
+.info{
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: start;
+    margin: 2rem 0 4rem 0;
+}
+.info button{
+    margin-top: 1rem;
+    width: 20%;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #b2c3d3;
+}
+.info button:hover{
+    background-color: red;
+    color: bisque;
+}
